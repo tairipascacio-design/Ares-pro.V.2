@@ -1,0 +1,6 @@
+{
+  "name": "Ares/Pro. v2 // TUG777",
+  "description": "Terminal de trading táctico en vivo conectado a Hyperliquid L1 con gráfico bélico, oráculo BTC, detector de liquidez y control por voz.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}

@@ -1,0 +1,76 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Cinzel', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #070709;
+    color: #f4f4f5;
+    overflow-x: hidden;
+  }
+}
+
+.font-display-gold {
+  font-family: var(--font-display);
+  font-weight: 900;
+  background: linear-gradient(180deg, #ffffff 0%, #fef08a 28%, #f5af19 70%, #b47808 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 12px rgba(245, 175, 25, 0.35));
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.surface-panel {
+  background-color: #0e0e12;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.surface-inset {
+  background-color: #08080b;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+@keyframes kaching-flash {
+  0% {
+    box-shadow: 0 0 0 0 rgba(245, 175, 25, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 32px 4px rgba(245, 175, 25, 0.25);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(245, 175, 25, 0);
+  }
+}
+
+.animate-kaching {
+  animation: kaching-flash 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Custom thin dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #08080b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
